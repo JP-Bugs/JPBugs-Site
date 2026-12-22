@@ -1,0 +1,163 @@
+@font-face {
+    font-family: "Cocoa";
+    src: url("fonts/Cocoa Delight Demo.otf") format("opentype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    background-image: linear-gradient( rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5) ), url("images/bg-gradient-blur.jpg");
+    background-attachment: fixed;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.title {
+    font-family: "Cocoa", sans-serif;
+    font-size: 4em;
+    font-weight: normal;
+    color: #1bcff3;
+    -webkit-text-stroke-width: 2px;
+    -webkit-text-stroke-color: black;
+    margin-bottom: 1px;
+}
+
+.subtitle {
+    font-size: 20px;
+    color: #1bcff3;
+    margin-top: 1px;
+}
+
+.nameBox {
+    width: 900px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 auto;
+}
+
+.socials a {
+    text-decoration: none;
+}
+
+.socialIcon {
+    height: 70px;
+    margin: 0px 15px;
+    transition-duration: 0.1s;
+    transition-timing-function: ease-in-out;
+    cursor: pointer;
+}
+
+.socialIcon:hover {
+    transform: translateY(-5px)
+}
+
+.introduction {
+    font-size: 30px;
+    line-height: 38px;
+    font-weight: bold;
+    max-width: 420px;
+    margin: 0px 20px 0px 0px;
+    color: white;
+}
+
+.line {
+    border: none;
+    border-top: 3px solid #1bcff3;
+    width: 30%;
+    margin: 40px auto;
+    border-radius: 3px;
+}
+
+.contentIntro {
+    font-size: 25px;
+    font-weight: bold;
+    margin-top: 10px;
+    color: white;
+}
+
+.contentBox {
+    width: 900px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    margin: 0 auto;
+}
+
+.littleTitles {
+    color: aqua;
+    font-size: 30px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+iframe {
+    width: 300px;
+    aspect-ratio: 16 / 9;
+    border: none;
+    border-radius: 8px;
+}
+
+.video-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    list-style: none;
+    padding: 0;
+    margin: 0 auto;
+    max-width: 640px;
+}
+
+.game-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    list-style: none;
+    padding: 0;
+    margin: 0 auto;
+    max-width: 640px;
+}
+
+.gameIcon {
+    height: 169px;
+    transition-duration: 0.1s;
+    transition-timing-function: ease-in-out;
+    cursor: pointer;
+    border-radius: 15px;
+}
+
+.gameIcon:hover{
+  transform: scale(1.06);
+  transition-duration: 0.1s;
+  cursor: pointer;
+}
+
+footer p{
+    font-size: 20px;
+    color: white;
+    margin-top: 60px;
+}
+
+.contact{
+    display: inline-block;
+    padding: 12px 0px;
+    width: 150px;
+    color: white;
+    background-color: #1bcff3;
+    margin-inline: 20px;
+    margin-bottom: 30px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 15px;
+}
+
+.contact:hover{
+  transform: scale(1.06);
+  transition-duration: 0.1s;
+  cursor: pointer;
+}
